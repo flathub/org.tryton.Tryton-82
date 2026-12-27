@@ -2,7 +2,7 @@
     "name": "python3-tryton",
     "buildsystem": "simple",
     "build-commands": [
-        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"tryton[calendar]==8.2.2\" --no-build-isolation"
+        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"tryton[calendar]==8.2.3\" --no-build-isolation"
     ],
     "sources": [
         {
@@ -17,8 +17,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/65/1e/d590f82e14db75945b03f6b63e0f19662e0340babd8f574fdb1bb5a015e2/pygobject-3.58.1.tar.gz",
-            "sha256": "4c80598ade17fbaa7798e01a25d0bf29ce109740786026a074c5c62bb3e79d23"
+            "url": "https://files.pythonhosted.org/packages/1b/88/24aad4769bf866b5c408963912bfe79ddc9455c99c6489eb7ee2c17380bf/pygobject-3.58.2.tar.gz",
+            "sha256": "8247a76cf09b259e604d2d57320aecd5f4e904c20ce85604030f8678e3ea49e9"
         },
         {
             "type": "file",
@@ -27,8 +27,8 @@
         },
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/bd/5d/0df11811bea8008100f4eb2bd48701bd5ef89f1c40604b5617c7632e924d/tryton-8.2.2-py3-none-any.whl",
-            "sha256": "83e21f9473f302e8f4b1fbb098f0836b1557a402860b5282f4a511d6d0067b68"
+            "url": "https://files.pythonhosted.org/packages/8d/5c/416a9b25a87a9945bcec9066f7bfef10dff764f7abd860df9e238ef9d110/tryton-8.2.3-py3-none-any.whl",
+            "sha256": "194eccfc5da80bd36b91f0453d43bcc9faf11cb8ec6a36b5c96cb7af017dd20d"
         },
         {
             "type": "file",
